@@ -57,6 +57,12 @@ Full-stack developer with 6+ years of commercial experience in remote and on-sit
   <img width="390" src="https://github-readme-stats-salesp07.vercel.app/api?username=yahyobek0606&count_private=true&show_icons=true&theme=tokyonight&rank_icon=github&border_radius=10" alt="GitHub stats"/>
 </div>
 
+## Random Dev Quote
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote"/>
+</div>
+
 ## Contributions
 
 <div align="center">
