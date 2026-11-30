@@ -8,35 +8,36 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yaxyobek-toxirjonov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:yakhya.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://wa.me/19176727479"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 ---
 
 ## About
 
-Full-stack developer with 6+ years of commercial experience in remote and on-site teams of 2 to 50 engineers, including 2+ years as a Team Lead. I work across the full lifecycle — refining requirements with product owners, scoping sprints, building clean UI/UX, and shipping with automated CI/CD, high test coverage, and production observability.
+Full-stack developer with 6+ years of commercial experience in remote and on-site teams of 2 to 50 engineers, including 2+ years as a Team Lead. I work across the full lifecycle: refining requirements with product owners, scoping sprints, building clean UI/UX, and shipping with automated CI/CD, high test coverage, and production observability.
 
-- **Distributed systems** — microservices, fault-tolerant architectures, services scaled to **500k RPS**
-- **Applied AI** — production RAG, sub-second AI call-center automation, agentic development workflows that cut AI costs and speed up delivery by **60%+**
-- **Engineering leadership** — Agile delivery, team processes, reliability, and developer productivity
+- **Distributed systems**: microservices, fault-tolerant architectures, services scaled to **500k RPS**
+- **Applied AI**: production RAG, sub-second AI call-center automation, agentic development workflows that cut AI costs and speed up delivery by **60%+**
+- **Engineering leadership**: Agile delivery, team processes, reliability, and developer productivity
 
 ## Experience
 
-**Sandbox365** — Team Lead & Full-Stack Developer, AI-Native Development · *2024 – 2026*
-- Built an agentic development workflow where AI agents implement and peer-review tickets before human sign-off — **>60% faster** feature delivery, guarded by Playwright E2E suites
+**Sandbox365** | Team Lead & Full-Stack Developer, AI-Native Development · *2024-2026*
+- Built an agentic development workflow where AI agents implement and peer-review tickets before human sign-off, delivering features **>60% faster**, guarded by Playwright E2E suites
 - Reduced LLM infrastructure spend by **60%** through a RAG pipeline audit and prompt caching
 - Delivered a real-time RAG-powered AI call center with **p99 < 800 ms** response latency
 - Set up full-stack observability (Prometheus, Grafana, Loki) from scratch, sharply reducing MTTD
 
-**Mindox** — Team Lead & Full-Stack Developer · *2021 – 2024*
+**Mindox** | Team Lead & Full-Stack Developer · *2021-2024*
 - Led cross-functional delivery with Product Owners and established Scrum/Kanban execution
 - Shipped a multi-platform ecosystem (Stripe billing, Next.js, Electron, browser extensions) on Kubernetes
-- Architected SAGA-based payment workflows with idempotency keys and ACID locking — **0% duplicate purchases**
+- Architected SAGA-based payment workflows with idempotency keys and ACID locking, achieving **0% duplicate purchases**
 
-**Urfan** — Full-Stack Developer · *2020 – 2022*
+**Urfan** | Full-Stack Developer · *2020-2022*
 - Decomposed a monolith into microservices under 100k RPS, cutting p99 latency **~82%** (2,000 ms → 350 ms)
 - Scaled PostgreSQL with read/write splitting and replicas to hold **200k RPS** after traffic doubled
-- Migrated service-to-service calls from REST to gRPC — **80% faster** with lower serialization overhead
+- Migrated service-to-service calls from REST to gRPC, making calls **80% faster** with lower serialization overhead
 
 ## Tech Stack
 
